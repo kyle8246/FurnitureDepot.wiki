@@ -6,15 +6,15 @@ This project is dedicated to developing a comprehensive database-driven applicat
 The purpose of FurnitureDepot Systems is to apply the knowledge learned in DB I and DB II courses to the design and implementation of a database application. This application will allow store employees/administrators to manage rentals, returns, and member registrations efficiently. The system will encompass database design, interaction with a DBMS through a programming language, SQL queries, and the use of stored procedures.
 
 ## Team Information
-### Group Number:
+### Group Number
 * cs6232-g2
 
-### Members:
+### Members
 * Mahmudul Hasan <mh00471@my.westga.edu>
 * Trevor Hindman <thindma1@my.westga.edu>
 * Kyle Richard <kr00277@my.westga.edu>
 
-### Instructor/Customer:
+### Instructor/Customer
 * Dr. Li Yang <lyang@westga.edu>
 
 ## Project Resources
