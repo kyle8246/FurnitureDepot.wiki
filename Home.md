@@ -28,9 +28,9 @@ These sketches provide an early look at the proposed user interface for Furnitur
 ### Database Design (ERD/EERD)
 Our database design document outlines the structure of the data storage solution for FurnitureDepot Systems. It includes entity-relationship diagrams to visualize the database schema. Link (TBD)
 
-### Development Approach
+## Development Approach
 Our team is employing an Agile development methodology, focusing on iterative and incremental progress. We prioritize collaboration, customer feedback, and flexible response to change.
 
-### Contact Information
+## Contact Information
 For more details or to provide feedback, please reach out to any of our team members.
 
