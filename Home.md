@@ -20,12 +20,11 @@ The purpose of FurnitureDepot Systems is to apply the knowledge learned in DB I 
 ## Project Resources
 
 ### Product Backlog
-The product backlog lists all features and requirements for the FurnitureDepot Systems, prioritized to guide the development process. This document is subject to updates as the project progresses. 
-https://drive.google.com/drive/folders/1AqcbZAkc8pVyXGn4619f5TgqQDYb7_zc?usp=sharing
+The [Product Backlog](https://drive.google.com/drive/folders/1AqcbZAkc8pVyXGn4619f5TgqQDYb7_zc?usp=sharing) lists all features and requirements for the FurnitureDepot Systems, prioritized to guide the development process. This document is subject to updates as the project progresses. 
+
 
 ### Initial Mockups
-These sketches provide an early look at the proposed user interface for FurnitureDepot Systems. They offer a visual reference for the application's layout and functionality. 
-https://drive.google.com/drive/folders/1kkfwh2jRhZZr691LyIA5MSklbJbEoyc6?usp=sharing
+These [Initial Mockups](https://drive.google.com/drive/folders/1kkfwh2jRhZZr691LyIA5MSklbJbEoyc6?usp=sharing) provide an early look at the proposed user interface for FurnitureDepot Systems. They offer a visual reference for the application's layout and functionality. 
 
 ### Database Design (ERD/EERD)
 Our database design document outlines the structure of the data storage solution for FurnitureDepot Systems. It includes entity-relationship diagrams to visualize the database schema. Link (TBD)
