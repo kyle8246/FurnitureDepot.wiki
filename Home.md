@@ -3,7 +3,7 @@
 This project is dedicated to developing a comprehensive database-driven application to manage furniture rentals for the FurnitureDepot store. Our goal is to streamline the process for employees and administrators, making furniture rental and management efficient and user-friendly.
 
 ## Project Purpose
-The purpose of FurnitureDepot Systems is to apply the knowledge learned in DB I and DB II courses to the design and implementation of a database application. This application will allow store employees/administrators to manage rentals, returns, and member registrations efficiently. The system will encompass database design, interaction with a DBMS through a programming language, SQL queries, and the use of stored procedures.
+The purpose of FurnitureDepot Systems is to apply the knowledge learned in DB I and DB II for the design and implementation of a database application. This application will allow store employees/administrators to manage rentals, returns, and member registrations efficiently. The system will encompass database design, interaction with a DBMS through a programming language, SQL queries, and the use of stored procedures.
 
 ## Team Information
 ### Group Number
