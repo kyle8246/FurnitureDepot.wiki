@@ -24,7 +24,7 @@ The [Product Backlog](https://drive.google.com/file/d/10Kf7cscu9cjL6KC-Y-d2fOEWM
 
 
 ### Initial Mockups
-These [Initial Mockups](https://drive.google.com/drive/folders/1kkfwh2jRhZZr691LyIA5MSklbJbEoyc6?usp=sharing) provide an early look at the proposed user interface for FurnitureDepot Systems. They offer a visual reference for the application's layout and functionality. 
+These [Initial Mockups](https://drive.google.com/file/d/1joNZB0QY6W9ECCu0AlqKtfDuUm5TDoes/view?usp=drive_link) provide an early look at the proposed user interface for FurnitureDepot Systems. They offer a visual reference for the application's layout and functionality. 
 
 ### Database Design (ERD/EERD)
 Our [Database Design](https://drive.google.com/file/d/1W9qtyYGadtxTd2NjHOPUXH-uesS5TUbq/view?usp=drive_link) document outlines the structure of the data storage solution for FurnitureDepot Systems. It includes entity-relationship diagrams to visualize the database schema. Link (TBD)
