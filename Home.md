@@ -10,7 +10,7 @@ The purpose of FurnitureDepot Systems is to apply the knowledge learned in DB I 
 * cs6232-g2
 
 ### Members
-* Mahmudul Hasan <mh00471@my.westga.edu>
+* (Scrum Master) Mahmudul Hasan <mh00471@my.westga.edu>
 * Trevor Hindman <thindma1@my.westga.edu>
 * Kyle Richard <kr00277@my.westga.edu>
 
