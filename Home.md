@@ -20,7 +20,7 @@ The purpose of FurnitureDepot Systems is to apply the knowledge learned in DB I 
 ## Project Resources
 
 ### Product Backlog
-The [Product Backlog](https://drive.google.com/file/d/1pxKaB_MAlFHrkY5XPa3Uzz447tz7Z20z/view?usp=drive_link) lists all features and requirements for the FurnitureDepot Systems, prioritized to guide the development process. This document is subject to updates as the project progresses. 
+The [Product Backlog](https://drive.google.com/file/d/1OaZRmqkSmpH56AXvo81XxfCU3qSsy8PO/view?usp=drive_link) lists all features and requirements for the FurnitureDepot Systems, prioritized to guide the development process. This document is subject to updates as the project progresses. 
 
 
 ### Initial Mockups
